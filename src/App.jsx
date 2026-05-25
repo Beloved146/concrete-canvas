@@ -30,7 +30,7 @@ import art28 from "./assets/art28.jpeg"
 import art29 from "./assets/art29.jpeg"
 import art30 from "./assets/art30.jpeg"
 import art31 from "./assets/art31.jpeg"
-import art32 from "./assets/art32.jpeg"
+import art311 from "./assets/art311.jpeg"
 import art33 from "./assets/art33.jpeg"
 import art34 from "./assets/art34.jpeg"
 import art35 from "./assets/art35.jpeg"
@@ -371,14 +371,14 @@ export default function App() {
         "While others sketch on paper I choose digital because real value is built onchain..",
     },
     {
-      id: 32,
-      title: "Moai statues  ",
-      artist: "@HaridevR",
+      id: 311,
+      title: " I delivered a Moai  ",
+      artist: "@kidsdq",
       category: "Handmade art",
-      image:art32,
+      image:art311,
 
       description:
-        "Moai statues protecting the concrete vault, handmade art...",
+        "Big thanks to Concrete for the inspiration...",
     },
     {
       id: 33,
@@ -405,7 +405,7 @@ export default function App() {
       title: "The golden Concrete “C”  ",
       artist: "@RehanKhanSafi",
       category: "Handmade art",
-      image:art36,
+      image:art35,
 
       description:
         "The golden Concrete “C” placed on the head symbolizes focus .",
